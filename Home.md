@@ -1,7 +1,7 @@
-# Welcome to the community wiki!
+# Welcome to the Community Wiki!
 
-Giving this a try as we move towards a website landing page for all things Community. Until that site is up and running this Community Wiki page is intended for working docs such as the Weekly Open Hour Agenda items and for links to YouTube video recordings as well as meeting minutes or weekly summaries.
+We are giving this a try as we move towards a landing page. Until then, this is intended for links to a Google Docs for each weekly agenda and finalized meeting minutes or summaries for the Weekly Open Hour.
 
-We are open to feedback, let us know if something isn't working or if something is working well. We want to hear from you.
+We are open to feedback, let us know if something isn't working or if something is working well. We want to hear from you. Please email us cfaris@saltstack.com and/or sage@saltstack.com
 
  
