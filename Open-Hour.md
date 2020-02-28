@@ -1,10 +1,10 @@
-# Weekly Agendas
-- 2020-02-06
-- 2020-02-13
+# Weekly Agendas and Meeting Minutes
+## Past
+
 - 2020-02-20
 - 2020-02-27
 
-Upcoming
+## Upcoming
 - 2020-03-05
 - 2020-03-12
 - 2020-03-19
