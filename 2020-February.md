@@ -74,7 +74,7 @@ Slide PDF will have the link to the project in GitHub and will be posted with ot
   - Python cryptography backend, priority and when is TBD
   - if we stop support on Python 2 then we can move towards more cryptography
   - Native minions (Networking) in the works and in testing, can dive deeper later and get community engagement
-
+  - Future topic: formulas as second line integration test to validate master - Cassandra will follow up
 
 
 # 2020-02-27
