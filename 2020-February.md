@@ -65,8 +65,16 @@ Slide PDF will have the link to the project in GitHub and will be posted with ot
   - Need help with tests, we are engaging individually so reach out to Sage, Cassandra, Moe, or any one on the Core team we will do a Test Clinic
   - Salt Black, first merge for Sodium and will need PR author's attention, but we don't have a specific date, yet will announce it when we do (Wayne)
     - All PR authors we can keep you posted and will keep communication going as we get closer to merging Salt Black
-  - Py Test (Pedro) get black in first into Sodium and then after 
-INCOMPLETE
+  - Py Test (Pedro) get black in first into Sodium and then then 3 PRs on PyTest, first switching to pytest, plain asserts ( unit test doesn't need to do this), example and some changes for pytest, tests for modules --> master branch - outside of that working on other things such as: request to test custom modules outside of salt code base, move to pytest will simplify, and other code to facilitate that, when that will go into master is TBD - functional tests - in the roadmap but not in a PR yet, researching and we want to switch to functional testing in the future, moving away from integration testing  and test as needed and broaden functional testing, may cause to rewrite integration tests, but when that is still TBD, not the first iteration of pytest 
+
+  - # 55914 make it early in Sodium, yes (Sage put it into the project and labeled it) assigned to Joe Eacott, Sage to follow up as it may need reassignment
+  - write down the sequence of Black and PyTest - Cassandra, Pedro, Wayne to follow up
+  - SEP for master to not run as root - in progress
+  - Pycrpto changing to Pycryptodome - in progress
+  - Python cryptography backend, priority and when is TBD
+  - if we stop support on Python 2 then we can move towards more cryptography
+  - Native minions (Networking) in the works and in testing, can dive deeper later and get community engagement
+
 
 
 # 2020-02-27
