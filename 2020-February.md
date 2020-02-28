@@ -56,8 +56,6 @@ Megan Wilhite
 looking forward for Sodium dates
      - May 6 Feature merge freeze
      - May 12 RC for Sodium
-
-Slide PDF will have the link to the project in GitHub and will be posted with other docs.
     
 ### Community Qs
   - PRs passing tests - Sage and Dwoz will look into it
