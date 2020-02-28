@@ -1,7 +1,7 @@
 # Weekly Agendas and Meeting Minutes
 ## Past
 
-- 2020-02-20
+- [2020-02-20](https://github.com/sagetherage/community/wiki/2020-February#2020-02-20)
 - [2020-02-27](https://github.com/sagetherage/community/wiki/2020-February#2020-02-27)
 
 ## Upcoming
